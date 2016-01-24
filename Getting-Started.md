@@ -1,5 +1,4 @@
 ## Getting Started with Carrot.js
-***
 
 
 How to install:
